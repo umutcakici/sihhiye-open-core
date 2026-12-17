@@ -13,11 +13,12 @@ Millions of adults aged 50–70 already use smartphones daily without knowing wh
 **Sıhhiye Open Core** is the open-source architecture, safety specification, catalog schema, and local-AI benchmark layer behind **Sıhhiye** (currently in private TestFlight beta v1.2.2 with **414/414 automated tests passing**, **23,137 official Turkish medicines**, and **10,525 package leaflets** indexed offline).
 
 ### Core Principles (Zero-Cloud, Zero-Surveillance)
-- **Zero Cloud · Zero Accounts · Zero Tracking:** Medication lists, schedules, and notes stay strictly on the user's phone. Family handoff works locally via QR code (`"Set up for a loved one"`).
+- **Zero Cloud · Zero Accounts · Zero Tracking:** Medication lists, schedules, allergies, and notes stay strictly on the user's phone. Serverless family handoff works locally via **QR code and NFC tap** (`"Set up for a loved one"`).
+- **Zero-Byte Offline Spoken Readout & Onboarding:** On-device spoken readout (medicine name, time, remaining count, expiry date) with zero network traffic, paired with a calm animated ceramic nurse onboarding guide for 50–70+ readers.
 - **GPS-Private Duty Pharmacy Lookup:** Location coordinates never leave the phone; the device fetches only city-level public listings and computes nearest-pharmacy distance locally.
-- **Deterministic Safety Gates (Zero Hallucinations):** On-device OCR and GS1 DataMatrix scanning reject uncertain matches (`"Couldn't verify — show your pharmacist"`) instead of guessing. Every simplified safety badge (food, driving, pregnancy) is anchored to a verbatim official leaflet quote.
+- **Deterministic Safety Gates (Zero Hallucinations):** Native on-device box cropping (`VisionKit` / `ML Kit`, `+0 MB`, `$0`), OCR, and GS1 DataMatrix verification reject uncertain matches (`"Couldn't verify — show your pharmacist"`) instead of guessing. Every simplified safety badge (food, driving, pregnancy) is anchored to a verbatim official leaflet quote, alongside active-ingredient interaction and allergy checks.
 - **Clear Medicine vs. Supplement Separation:** Dietary supplements are strictly separated from licensed medicines with permanent warnings (`"Not a medicine · Dietary supplement · No official leaflet"`) and regulatory upper-limit references.
-- **Built for Everyday, Low-End Phones & Underserved Languages:** Offline human-recorded calm voice reminders for languages lacking mobile TTS (starting with **Kurdish Kurmancî** and **Turkish**), expanding via pluggable country registry adapters (Turkey → Serbia `ALIMS`, Balkans, European diaspora, Global South).
+- **Built for Everyday, Low-End Phones & Underserved Languages:** Live **Turkish, English, and Kurdish (Kurmancî)** UI modules with offline human-recorded calm voice reminders for languages lacking mobile TTS, expanding via pluggable country registry adapters (Turkey → Serbia `ALIMS`, Balkans, European diaspora, Global South).
 
 ---
 

@@ -13,11 +13,12 @@
 **Sıhhiye Open Core**, şu an kapalı aile TestFlight betasında olan **Sıhhiye**'nin (`v1.2.2` · **414/414 otomatik test yeşil** · **23.137 resmî ilaç** ve **10.525 kullanma talimatı** çevrimdışı indekslenmiş) açık kaynaklı mimari, güvenlik şartnamesi, açık katalog şeması ve yerel yapay zekâ ölçüm katmanıdır.
 
 ### Temel İlkeler (Sıfır Bulut, Sıfır İzleme)
-- **Sıfır Bulut · Sıfır Hesap · Sıfır Reklam/İzleme:** İlaç listesi, saatler ve notlar yalnız kullanıcının kendi telefonunda kalır. Aile kurulumu sunucusuz **QR aktarım** (`"Yakınım için hazırla"`) ile çalışır.
+- **Sıfır Bulut · Sıfır Hesap · Sıfır Reklam/İzleme:** İlaç listesi, saatler, alerji kayıtları ve notlar yalnız kullanıcının kendi telefonunda kalır. Sunucusuz aile kurulumu **QR kod ve NFC dokundur-aktar** (`"Yakınım için hazırla"`) ile çalışır.
+- **0-Bayt Çevrimdışı Sesli Okuma & Sıcak Rehber:** İlaç adı, saat, kalan adet ve son kullanma tarihini ağ trafiği olmadan cihaz içinde okuyan hoparlör akışı ve 50–70 yaş kullanıcılar için hareketli seramik hemşire başlangıç rehberi.
 - **GPS-Gizli Nöbetçi Eczane:** Konum verisi hiçbir sunucuya gönderilmez; cihaz yalnızca il bazlı kamusal listeyi alır ve en yakın eczaneye uzaklığı telefonun kendi içinde hesaplar.
-- **Sıfır Halüsinasyon Güvenlik Kilidi:** Cihaz-içi OCR ve GS1 DataMatrix karekod doğrulaması emin olmadığı eşleşmeleri tahmin etmek yerine reddeder (`"Tanıyamadım, eczacına göster"`). Her sadeleştirilmiş güvenlik rozeti (aç-tok, araç kullanımı, gebelik) birebir resmî prospektüs cümlesine bağlıdır.
+- **Sıfır Halüsinasyon Güvenlik Kilidi:** Cihaz-içi `VisionKit`/`ML Kit` kutu kırpma (`+0 MB`, `$0`), OCR ve GS1 DataMatrix doğrulaması emin olmadığı eşleşmeleri tahmin etmek yerine reddeder (`"Tanıyamadım, eczacına göster"`). Her güvenlik rozeti birebir prospektüs cümlesine kilitlidir; etkileşim ve alerji kontrolleri çevrimdışı çalışır.
 - **İlaç ve Takviye Kesin Ayrımı:** Takviye edici gıdalar beşerî ilaçlardan kesin biçimde ayrılır (`"İlaç değil · Takviye edici gıda · Resmî prospektüs yok"`).
-- **Eski/Günlük Telefonlar ve Çok Dilli Erişim:** Mobil sesli okuma (TTS) desteği olmayan dillerde anadili konuşucularla kaydedilmiş çevrimdışı sıcak insan sesi uyarıları (**Kürtçe Kurmancî**, **Türkçe**), ardından ülke ülke tak-çalıştır katalog adaptörleri (Türkiye → Sırbistan `ALIMS`, Balkanlar ve AB gurbet toplulukları).
+- **Eski/Günlük Telefonlar ve Çok Dilli Erişim:** Kodda hazır **Türkçe, İngilizce ve Kürtçe (Kurmancî)** arayüzler, mobil TTS olmayan diller için anadili sesli uyarılar ve ülke ülke tak-çalıştır katalog adaptörleri (Türkiye → Sırbistan `ALIMS`, Balkanlar ve AB gurbet toplulukları).
 
 ---
 
