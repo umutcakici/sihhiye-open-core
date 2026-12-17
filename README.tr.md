@@ -14,7 +14,8 @@
 
 ### Temel İlkeler (Sıfır Bulut, Sıfır İzleme)
 - **Sıfır Bulut · Sıfır Hesap · Sıfır Reklam/İzleme:** İlaç listesi, saatler, alerji kayıtları ve notlar yalnız kullanıcının kendi telefonunda kalır. Sunucusuz aile kurulumu **QR kod ve NFC dokundur-aktar** (`"Yakınım için hazırla"`) ile çalışır.
-- **0-Bayt Çevrimdışı Sesli Okuma & Sıcak Rehber:** İlaç adı, saat, kalan adet ve son kullanma tarihini ağ trafiği olmadan cihaz içinde okuyan hoparlör akışı ve 50–70 yaş kullanıcılar için hareketli seramik hemşire başlangıç rehberi.
+- **0-Bayt Çevrimdışı Sesli Okuma & Sözlük-Kilitli Sesli İlaç Arama:** Kişisel ilaç adı, saat, kalan adet ve SKT'yi ağ trafiği olmadan cihaz içinde okuyan hoparlör akışı + zor ilaç adlarını söyleyemeyen yaşlılar için sıfır kişisel verili, 1.000+ TİTCK ilaç/etken madde sözlüğüne ve yerel BİLGE 1B doğrulamasına kilitli anonim sesli katalog arama katmanı.
+- **Canlı Kamera İlaç Kutusu Tanıma ("Bu kutu ne?"):** Cihaz-içi `VisionKit`/`ML Kit` kutu kırpma (`+0 MB`, `$0`) ve basılı kutu görsel/metin tanıma; hap rengi/şeklinden tahmin kesinlikle yasaktır, belirsiz kutuda `"Tanıyamadım, eczacına göster"` döner.
 - **GPS-Gizli Nöbetçi Eczane:** Konum verisi hiçbir sunucuya gönderilmez; cihaz yalnızca il bazlı kamusal listeyi alır ve en yakın eczaneye uzaklığı telefonun kendi içinde hesaplar.
 - **Sıfır Halüsinasyon Güvenlik Kilidi:** Cihaz-içi `VisionKit`/`ML Kit` kutu kırpma (`+0 MB`, `$0`), OCR ve GS1 DataMatrix doğrulaması emin olmadığı eşleşmeleri tahmin etmek yerine reddeder (`"Tanıyamadım, eczacına göster"`). Her güvenlik rozeti birebir prospektüs cümlesine kilitlidir; etkileşim ve alerji kontrolleri çevrimdışı çalışır.
 - **İlaç ve Takviye Kesin Ayrımı:** Takviye edici gıdalar beşerî ilaçlardan kesin biçimde ayrılır (`"İlaç değil · Takviye edici gıda · Resmî prospektüs yok"`).
