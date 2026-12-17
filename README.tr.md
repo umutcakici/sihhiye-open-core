@@ -23,13 +23,13 @@
 
 ---
 
-## Uygulama İçi Ekranlar ve Kalıcı Tasarım Dili
+## Uygulama İçi Güncel Özellik Ekranları
 
-Sıhhiye, ortak görsel kimlik olarak **Sıcak Mat-Seramik 3B** tasarım dilini (sıcak kâğıt yüzey `#FAF6EE`, adaçayı/toprak tonları, mat porselen dokulu ilaç ikonları, yumuşak katmanlı gölgeler) ve tek dokunuşla açılan **WCAG AAA Yüksek Kontrast ("Daha net")** modunu (`≥7,02:1` yazı kontrastı, keskin vektör yedeği) birleştirir.
+Aşağıdaki tüm görüntüler mağaza tanıtım afişi olmadan doğrudan uygulama içi güncel özellik akışlarını gösterir (**Sıcak Mat-Seramik 3B** tasarım dili · sıcak kâğıt `#FAF6EE` + tek dokunuşla açılan **WCAG AAA Yüksek Kontrast** modu `≥7,02:1`).
 
-| Sıcak Mat-Seramik 3B (v2 Bugün) | WCAG AAA Yüksek Kontrast (v1.2.2) | İnsan Onaylı Kutu Doğrulama | Büyük Yazılı Resmî Prospektüs |
+| Benzer İlaç ve Kutu Ayrımı | Resmî Prospektüs ve Etken Madde | İnsan Onaylı Kutu Karşılaştırma | Çevrimdışı Hatırlatma Saati |
 |---|---|---|---|
-| <img src="assets/v2_ceramic_today.jpg" width="210" alt="Sıhhiye v2 Sıcak Mat-Seramik 3B Bugün ekranı"> | <img src="assets/v1_2_high_contrast_today.png" width="210" alt="Sıhhiye v1.2.2 Yüksek Kontrast Bugün ekranı"> | <img src="assets/v1_2_scan_confirm.png" width="210" alt="Sıhhiye kutu doğrulama ekranı"> | <img src="assets/v1_2_leaflet_large_text.png" width="210" alt="Sıhhiye büyük yazılı kullanma talimatı ekranı"> |
+| <img src="assets/search.png" width="205" alt="Sıhhiye benzer ilaç ve kutu ayrımı ekranı"> | <img src="assets/leaflet.png" width="205" alt="Sıhhiye resmî kullanma talimatı ve etken madde ekranı"> | <img src="assets/confirmation.png" width="205" alt="Sıhhiye kutu karşılaştırma onay ekranı"> | <img src="assets/schedule.png" width="205" alt="Sıhhiye çevrimdışı hatırlatma saati seçimi"> |
 
 ---
 

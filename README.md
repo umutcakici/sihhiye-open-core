@@ -23,13 +23,13 @@ Millions of adults aged 50–70 already use smartphones daily without knowing wh
 
 ---
 
-## In-App Screens & Permanent Design Language
+## In-App Screens & Current Feature Flows
 
-Sıhhiye uses a **Warm Matte-Ceramic 3D** design language (calm warm-paper surfaces `#FAF6EE`, sage/earth accents, matte porcelain tactile pill icons, soft layered shadows) paired with a one-tap **WCAG AAA High-Contrast ("Clearer") mode** (`>= 7.02:1` text contrast, sharp vector fallback) designed specifically for 50–70+ readers.
+All screenshots below show actual in-app feature screens (no store marketing banners), built in Sıhhiye's **Warm Matte-Ceramic 3D** design language (warm paper `#FAF6EE`, matte porcelain pill icons) with a one-tap **WCAG AAA High-Contrast ("Clearer") mode** (`>= 7.02:1`).
 
-| Warm Matte-Ceramic 3D (v2 Today) | WCAG AAA High-Contrast (v1.2.2 Live) | Human-in-the-Loop Box Confirm | Large-Text Official Leaflet |
+| Search & Pack Disambiguation | Official Leaflet & Active Ingredient | Human-in-the-Loop Box Check | Offline Reminder Scheduling |
 |---|---|---|---|
-| <img src="assets/v2_ceramic_today.jpg" width="210" alt="Sihhiye v2 Warm Matte-Ceramic 3D Today screen"> | <img src="assets/v1_2_high_contrast_today.png" width="210" alt="Sihhiye v1.2.2 High-Contrast Today screen"> | <img src="assets/v1_2_scan_confirm.png" width="210" alt="Sihhiye box verification confirmation screen"> | <img src="assets/v1_2_leaflet_large_text.png" width="210" alt="Sihhiye large-text official leaflet screen"> |
+| <img src="assets/search.png" width="205" alt="Sıhhiye search returning distinct pack sizes"> | <img src="assets/leaflet.png" width="205" alt="Sıhhiye official leaflet source and active ingredient screen"> | <img src="assets/confirmation.png" width="205" alt="Sıhhiye box verification confirmation screen"> | <img src="assets/schedule.png" width="205" alt="Sıhhiye offline reminder time picker"> |
 
 ---
 
